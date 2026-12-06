@@ -31,10 +31,9 @@ machine-learning model to **predict it**.
 MediBuddy_Project_Package/
 |-- README.md
 |-- requirements.txt
-|-- notebook/MediBuddy_Complete_Project.ipynb   # full code, 20 charts, answers, model
-|-- data/                                       # two source Excel files + Workflow.xlsx
-|-- report/MediBuddy_Project_Report.docx        # written report
-|-- presentation/MediBuddy_Project_Presentation.pptx
+|-- MediBuddy_Complete_Project.ipynb   # full code, 20 charts, answers, model
+|-- MediBuddy_Project_Report.docx        # written report
+|-- MediBuddy_Project_Presentation.pptx
 |-- charts/                                     # all chart images (PNG)
 ```
 
